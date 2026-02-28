@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darkburn Production</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #111;
+      color: #eee;
+    }
+    header {
+      background: linear-gradient(to right, #000, #300);
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #f44336;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 1.2em;
+      color: #ddd;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #222;
+      padding: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #f44336;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #f44336;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1c1c1c;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      background: #2a2a2a;
+    }
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    .portfolio img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background: #000;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+    }
+    .row {
+      display: flex;
+      justify-content: center; /* Centers horizontally along the main axis */
+      align-items: center;     /* Centers vertically along the cross axis */
+    }
+    .logo{
+      width: 80px;
+    }
+    .column {
+      /*float: left;*/
+      
+    }
+
+      /* Clear floats after the columns */
+    .row:after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    .portfolioimg{max-width:300px;}
+    .servicesimg{max-width:200px;}
+    section h3{color:#f44336;}
+    a{
+      color:#f44336;
+    }
+    a:hover{
+      color:#ffffff;
+      text-decoration: none; 
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="row">
+    <div class="column">
+    <img class="logo" alt="logo"  src="images/darkburn-logo.png" alt="Project 2">
+    </div><div class="column">
+    <h1>Darkburn Production</h1>
+    <p>Creative Production is a part of business</p></div></div>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Darkburn Production is a creative company that blends design, production,
+      digital solutions, and music entertainment into one. We deliver unique
+      experiences for events, industries, and brands worldwide.
+
+      Darkburn production is a part of business Plan,Product, Prototype, Pormotion, Place fr
+      
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Design & Production</h3>
+        <img class="servicesimg" src="images/Screenshot 2569-02-28 at 11.00.12.png" alt="WEB">
+        <p>Web3, Product, Prop, Event, decorations, media, entertainment and industrial design.</p>
+      </div>
+      <div class="card">
+        <h3>Industrial Solutions</h3>
+        <img class="servicesimg" src="images/IMG_1085.PNG" alt="IOT">
+        <p>IoT, 3D Print and interactive display systems.</p>
+      </div>
+      <div class="card">
+        <h3>DJ & Event</h3>
+        <img class="servicesimg" src="images/IMG_2044.JPG" alt="DJ">
+        <p>Professional DJ shows, Organizer, sound engineer and event system.</p>
+      </div>
+      <div class="card">
+        <h3>Media Production</h3>
+        <img class="servicesimg" src="images/IMG_2046.JPG" alt="MEDIA">
+        <p>Video, beatmaking, mixing & mastering, Marketing solution.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+      <img class="portfolioimg" src="images/Gemini_Generated_Image_mjxmximjxmximjxm.png" alt="DJ" />
+      <img class="portfolioimg" src="images/Gemini_Generated_Image_jbxwkcjbxwkcjbxw.png" alt="Event" />
+      <img class="portfolioimg" src="images/IMG_2042.jpg" alt="3D Print" />
+      
+    </div>
+    <div>
+      <a href="http://carbonchain.online" target="_blank">carbonchain.online</a><br />
+      <a href="https://www.slideshare.net/slideshow/my-jirapat-profile-and-archievement-update-2026/284964945?utm_source=clipboard_share_button&utm_campaign=slideshare_make_sharing_viral_v2&utm_variation=variant&utm_medium=share"
+       target="_blank">more...</a></div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <!--<p>Email: soul0009@yahoo.com | Phone: +66 94242 6144</p>-->
+    <p>Follow us on social:<a href="https://linktr.ee/darkburn" target="_blank">DJ.Darkburn</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Darkburn Production. All rights reserved.</p>
+  </footer>
+</body>
+</html>
